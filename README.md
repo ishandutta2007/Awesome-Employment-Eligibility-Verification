@@ -1,23 +1,51 @@
-# Awesome-Employment-Eligibility-Verification
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Employment Eligibility Verification - Open-Source & SaaS Form I-9, E-Verify & Background Screening Tools" width="100%" />
+</p>
 
-Top Employment Eligibility Verification (Opensource) 🌟 Star if you like it! 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=whtte" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employment-Eligibility-Verification/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employment-Eligibility-Verification?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employment-Eligibility-Verification/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-A curated list of top Employment Eligibility Verification, Form I-9, and E-Verify software—emphasizing **Open-Source** solutions alongside **SaaS/Hosted Platforms**.
+# 🛡️ Awesome Employment Eligibility Verification
+
+> **Top Employment Eligibility Verification (Open-Source & SaaS) 🌟 Star if you like it! 🌟**
+
+A curated, SEO-friendly directory of the best **Employment Eligibility Verification**, **Form I-9**, **E-Verify**, **HR Compliance**, and **Background Screening** software—highlighting **Open-Source HRIS & Document Verification** solutions alongside **SaaS/Hosted Platforms**.
 
 ---
 
-## Open-Source
+## 📖 Table of Contents
 
-- **[OrangeHRM](https://www.orangehrm.com/)** — Comprehensive open-source HR management system with employee onboarding, document management, and compliance tracking modules.
-- **[Odoo HR](https://www.odoo.com/app/employees)** — Modular open-source ERP/HR suite supporting employee records, onboarding workflows, and custom compliance document verification.
-- **[Frappe HR](https://frappehr.com/)** — Modern, 100% open-source HR & payroll software built on the Frappe framework with onboarding checklists and document management.
-- **[Horilla](https://www.horilla.com/)** — Free and open-source HRMS featuring employee onboarding, document tracking, and workflow automation.
-- **[IceHrm](https://icehrm.com/)** — Open-source HR software for managing employee data, onboarding documents, and compliance records.
-- **[Sentrifugo](https://www.sentrifugo.com/)** — Free, open-source human resource management system with background check tracking and employee self-service onboarding.
+- [🔓 Open-Source](#-open-source)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 
 ---
 
-## SaaS/Hosted Platforms
+## 🔓 Open-Source
+
+Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.
+
+- **[Odoo HR](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Odoo Stars"/></a> — Modular open-source ERP and HR suite supporting employee records, onboarding workflows, and custom compliance document verification.
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="Paperless-ngx Stars"/></a> — Community-supported open-source document management system ideal for securely archiving, indexing, and auditing Form I-9 and identity verification records.
+- **[DocuSeal](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="DocuSeal Stars"/></a> — Open-source document signing and form-filling platform for digital Form I-9 signatures, onboarding packets, and audit-ready PDF workflows.
+- **[Frappe HR](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Frappe HR Stars"/></a> — Modern, 100% open-source HR & payroll software built on the Frappe framework with onboarding checklists and employee document management.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="Horilla Stars"/></a> — Free and open-source HRMS featuring employee onboarding, document tracking, and HR workflow automation.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="OrangeHRM Stars"/></a> — Comprehensive open-source HR management system with employee onboarding, document management, and compliance tracking modules.
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+The global employment screening and eligibility verification market (encompassing Form I-9, E-Verify, and background checks) is estimated at **$5B–$7B+ annually**, driven by remote hiring, gig-economy turnover, and stricter immigration/workforce compliance. The sector is **moderately fragmented**: while a few large incumbents (such as Equifax, First Advantage/Sterling, and HireRight) hold significant enterprise share, numerous specialized SaaS platforms (Checkr, Rippling, WorkBright) and open-source HRIS/document tools compete across SMB, mid-market, and API-first niches rather than a single winner-take-all monopoly.
+
+---
+
+## ☁️ SaaS/Hosted Platforms
 
 Sorted by company size (valuation / annual revenue, descending).
 
