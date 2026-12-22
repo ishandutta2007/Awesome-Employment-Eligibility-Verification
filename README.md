@@ -61,3 +61,23 @@ Sorted by company size (valuation / annual revenue, descending).
 | **[BambooHR](https://www.bamboohr.com/)** | SMB HRIS with digital onboarding, e-signatures, and I-9/E-Verify workflows. | **$10/employee/month** (Core plan; **$250/month** flat minimum for ≤25 employees) | No free forever plan; **7-day free trial** | **>$1B** valuation; **~$300M–$590M** estimated ARR |
 | **[Tracker I-9](https://www.trackercorp.com/)** | Enterprise electronic Form I-9 and E-Verify compliance software by Mitratech. | **~$2,500/year** starting enterprise package | No free forever plan or self-serve free trial (demo-only) | **Multi-billion dollar** PE-backed parent (Mitratech); standalone revenue undisclosed |
 | **[WorkBright](https://www.workbright.com/)** | Mobile-first employee onboarding and Smart I-9 compliance software. | **$9.50/user/month** (Smart I-9 Starter; ~$79–$158+/month base packages) | No free forever plan; **free trial available** (contact sales for trial duration/limits) | **~$5M–$10M** estimated annual revenue ($2.5M total funding) |
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employment-Eligibility-Verification&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employment-Eligibility-Verification&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Employment Eligibility Verification**! 🙏
+
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your network
+
+You can also support my work by buying me a coffee via **[GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** ☕.
+
