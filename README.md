@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=whtte" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Employment-Eligibility-Verification/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employment-Eligibility-Verification?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employment-Eligibility-Verification/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employment-Eligibility-Verification?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Employment-Eligibility-Verification/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -28,7 +28,7 @@ A curated, SEO-friendly directory of the best **Employment Eligibility Verificat
 
 ## 🔓 Open-Source
 
-Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.
+Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.
 
 - **[Odoo HR](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Odoo Stars"/></a> — Modular open-source ERP and HR suite supporting employee records, onboarding workflows, and custom compliance document verification.
 - **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="Paperless-ngx Stars"/></a> — Community-supported open-source document management system ideal for securely archiving, indexing, and auditing Form I-9 and identity verification records.
